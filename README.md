@@ -4,6 +4,8 @@ fibcheck is a lie detector for READMEs and docs. It reads a web app's documentat
 
 Built for the Kane CLI Hackathon, with Claude Code.
 
+**[Watch the 3-minute demo](https://youtu.be/B0KyQp1jjSk)**: one outdated line in Mealie's docs, followed from Kane's first failed run to the fix the maintainers merged.
+
 ## What it found
 
 - **[The fibcheck index](index/README.md):** 8 popular self-hosted web apps checked. 0 of 17 README claims were false. In their docs pages and wikis, 4 wrong or stale instructions were confirmed across 3 projects (Linkding 2, Mealie 1, Uptime Kuma 1), each with two failing Kane runs, a passing control and screenshots. For three of them, Kane also passed a fresh run that followed the corrected wording.
